@@ -18,5 +18,6 @@ describe('MD1', () => {
     cy.get(".list-group-item").contains("Three").should("not.have.class", "active");
     cy.get(".list-group-item").contains("Five").should("not.have.class", "active");
     cy.get(".list-group-item").contains("Seven").should("not.have.class", "active");
+    cy.get(".list-group-item").contains("Nine").should("not.have.class", "active");
   });
 });
